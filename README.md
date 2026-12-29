@@ -1,8 +1,8 @@
 # Funciones de la literatura en la esfera pública colombiana entre 2018 y 2020
 Esta investigación tuvo como propósito contrastar y validar las propuestas teóricas sobre las funciones de la literatura mediante evidencia hallada en un corpus de columnas de opinión de medios periodísticos colombianos (*El Espectador*, *El Tiempo* y la revista *Semana* entre los años 2018 y 2020). El corpus fue resultado de la investigación *Funciones de la literatura en la esfera pública colombiana: un análisis de corpus de columnas de opinión El Espectador, El Tiempo y revista Semana entre 2018 y 2020*. Además, esta propuesta se realizó con la asesoría de Juan Pablo Pino Posada en el marco del proyecto de investigación interna Arte, ciencia y tecnología en la esfera pública: el aporte de las Humanidades Digitales al análisis de los discursos de la esfera pública en Colombia de la Universidad EAFIT.
 ## Contenido del reposotorio
-`notebooks/` Cuaderno de Google Colab con el código de procesamiento y análisis del corpus de columnas de opinión.
-`anexos/` Microtesauro de la Unesco para la categoría literatura, tabla de resultados_filtrados y categorías de búsqueda utilizadas en el estudio.
+notebooks/ Cuaderno de Google Colab con el código de procesamiento y análisis del corpus de columnas de opinión.
+anexos/ Microtesauro de la Unesco para la categoría literatura, tabla de resultados_filtrados y categorías de búsqueda utilizadas en el estudio.
 ## Cómo usar el código
 1. Abre el archivo `Funciones de la literatura en la esfera pública.txt`.
 2. Descárgalo.
@@ -10,6 +10,6 @@ Esta investigación tuvo como propósito contrastar y validar las propuestas te�
 4. Carga el archivo `Funciones de la literatura en la esfera pública.txt`.
 5. Lee su contenido.
 ## Cómo citar
-Alzate-Gallo, D.C. (2027). Funciones de la literatura en la esfera pública colombiana: un análisis de corpus de columnas de opinión *El Espectador*, *El Tiempo* y la revista *Semana* entre 2018 y 2020 [Repositorio de GitHub / Código y anexos]. GitHub. https://github.com/dora-alzate/Funciones-literatura-esfera-publica/edit/main/README.md
+Alzate-Gallo, D.C. (2027). Funciones de la literatura en la esfera pública colombiana: un análisis de corpus de columnas de opinión *El Espectador*, *El Tiempo* y la revista *Semana* entre 2018 y 2020 [*Repositorio de GitHub / Código y anexos*]. GitHub. https://github.com/dora-alzate/Funciones-literatura-esfera-publica/edit/main/README.md
 ## Licencia
 CC BY 4.0
