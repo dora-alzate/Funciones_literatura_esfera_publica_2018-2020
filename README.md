@@ -1,4 +1,4 @@
-# Funciones-literatura-esfera-publica
+# Funciones de la literatura en la esfera pública colombiana entre 2018 y 2020
 Esta investigación tuvo como propósito contrastar y validar las propuestas teóricas sobre las funciones de la literatura mediante evidencia hallada en un corpus de columnas de opinión de medios periodísticos colombianos (*El Espectador*, *El Tiempo* y la revista *Semana* entre los años 2018 y 2020. El corpus fue resultado de la investigación *Funciones de la literatura en la esfera pública colombiana: un análisis de corpus de columnas de opinión El Espectador, El Tiempo y revista Semana entre 2018 y 2020*. Además, esta propuesta se realizó con la asesoría de Juan Pablo Pino Posada en el marco del proyecto de investigación interna Arte, ciencia y tecnología en la esfera pública: el aporte de las Humanidades Digitales al análisis de los discursos de la esfera pública en Colombia de la Universidad EAFIT.
 ## Contenido del reposotorio
 *`notebooks/` — Cuaderno de Google Colab con el código de procesamiento y análisis del corpus de columnas de opinión.
